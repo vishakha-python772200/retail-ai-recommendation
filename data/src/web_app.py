@@ -105,8 +105,7 @@ st.markdown('<div class="main-title">🛒 Retail AI Recommendation App</div>', u
 # ---------------------------------------------------
 # PATHS
 # ---------------------------------------------------
-model_folder = r"E:\VISHAKHA PYTHON ALL IMPORTANT DATA VERY IMPORTANT DATA\Vishakha ml small project\retail_ai_project\data\models"
-
+model_folder = os.path.join("data", "models")
 # ---------------------------------------------------
 # LOAD FILES
 # ---------------------------------------------------
